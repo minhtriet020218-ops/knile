@@ -1,0 +1,84 @@
+{
+    "level": 1,
+    "player": {
+        "health": 32.0,
+        "energy": 28.0,
+        "pos_x": 1656.0,
+        "pos_y": 1080.0,
+        "steps": 112,
+        "exp": 123,
+        "skill_points": 1,
+        "skill_slots": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": "jump_stomp"
+        },
+        "unlocked_active_skills": [
+            "jump_stomp"
+        ],
+        "unlocked_skill_nodes": [
+            "root",
+            "vitality",
+            "vit_branch"
+        ]
+    },
+    "enemies": [
+        {
+            "name": "lava_slime_boss",
+            "grid_x": 8,
+            "grid_y": 48,
+            "pos_x": 432,
+            "pos_y": 2352,
+            "health": 100
+        },
+        {
+            "name": "wind_slime_boss",
+            "grid_x": 73,
+            "grid_y": 10,
+            "pos_x": 3552,
+            "pos_y": 528,
+            "health": 100
+        },
+        {
+            "name": "water_slime_boss",
+            "grid_x": 83,
+            "grid_y": 53,
+            "pos_x": 4032,
+            "pos_y": 2592,
+            "health": 100
+        },
+        {
+            "name": "slime",
+            "grid_x": 55,
+            "grid_y": 12,
+            "pos_x": 2664,
+            "pos_y": 600,
+            "health": 50
+        },
+        {
+            "name": "slime",
+            "grid_x": 35,
+            "grid_y": 28,
+            "pos_x": 1704,
+            "pos_y": 1368,
+            "health": 50
+        },
+        {
+            "name": "slime",
+            "grid_x": 41,
+            "grid_y": 9,
+            "pos_x": 1992,
+            "pos_y": 456,
+            "health": 50
+        },
+        {
+            "name": "slime",
+            "grid_x": 52,
+            "grid_y": 15,
+            "pos_x": 2520,
+            "pos_y": 744,
+            "health": 50
+        }
+    ]
+}
